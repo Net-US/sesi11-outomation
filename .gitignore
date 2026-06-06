@@ -1,0 +1,3 @@
+tempdir/
+__pycache__/
+*.pyc
